@@ -6,10 +6,9 @@
 ただし、中身が実装されていません。
 実装して、ユニットテストが通るようにしてください。
 
-[![MS Build and Test](https://github.com/tpu-game-2024/comp2_12_quick_sort/actions/workflows/ms_test.yml/badge.svg)](https://github.com/tpu-game-2024/comp2_12_quick_sort/actions/workflows/ms_test.yml)
+[![MS Build and Test](https://github.com/gangqian392-create/comp2_12_quick_sort/actions/workflows/ms_test.yml/badge.svg)](https://github.com/gangqian392-create/comp2_12_quick_sort/actions/workflows/ms_test.yml)
 
 （このファイルの上の行の[tpu-game-2024]の部分(2か所)を自分のアカウント名に修正してください）
-
 
 # 進め方
 * 本リポジトリをforkしてください
