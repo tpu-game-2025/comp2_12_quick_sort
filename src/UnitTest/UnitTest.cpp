@@ -8,11 +8,11 @@ using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
 namespace UnitTest
 {
-	TEST_CLASS(基本確認)
+	TEST_CLASS(MainCheck)
 	{
 	public:
 
-		TEST_METHOD(一要素はそのまま)
+		TEST_METHOD(ItiyousoSonomama)
 		{
 			item items[1] = { {1, "Hello world!"} };
 			Assert::IsTrue(quick_sort(items, items + sizeof(items) / sizeof(item)));
@@ -20,7 +20,7 @@ namespace UnitTest
 
 		}
 
-		TEST_METHOD(２要素でそのまま)
+		TEST_METHOD(NiYousoSonomama)
 		{
 			item items[2] = {
 				{2, "Hello"},
@@ -31,7 +31,7 @@ namespace UnitTest
 			Assert::AreEqual("world!", items[1].value);
 		}
 
-		TEST_METHOD(２要素で入れ替え)
+		TEST_METHOD(NiyousoIrekae)
 		{
 			item items[2] = {
 				{9, "world!"},
@@ -43,7 +43,7 @@ namespace UnitTest
 		}
 	};
 
-	TEST_CLASS(品質確認)
+	TEST_CLASS(QualityCheck)
 	{
 		bool bubble_sort(item* begin, const item* end)
 		{
@@ -64,20 +64,20 @@ namespace UnitTest
 
 	public:
 
-		TEST_METHOD(NULLは帰り値がfalse)
+		TEST_METHOD(NULLhaKaeritifalse)
 		{
 			item items[1];
 			Assert::IsFalse(quick_sort(NULL, items));
 			Assert::IsFalse(quick_sort(items, NULL));
 		}
 
-		TEST_METHOD(endのアドレスが小さいのはダメ)
+		TEST_METHOD(endNoAdoresuTiisainoNG)
 		{
 			item items[1];
 			Assert::IsFalse(quick_sort(items + sizeof(items) / sizeof(item), items));
 		}
 
-		TEST_METHOD(たくさんの要素を入れ替え)
+		TEST_METHOD(TakusannIrekae)
 		{
 			const int NUM = 10000;
 			item *items = (item*)malloc(sizeof(item) * NUM);
@@ -99,7 +99,7 @@ namespace UnitTest
 			free(items);
 		}
 
-		TEST_METHOD(バブルソートとの比較)
+		TEST_METHOD(BaburusotoHikaku)
 		{
 			const int NUM = 100000;
 			std::random_device rnd;
